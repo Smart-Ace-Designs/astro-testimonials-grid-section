@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Barlow Semi Condensed",
+      provider: fontProviders.google(),
       cssVariable: "--font-barlow",
       weights: [400],
       styles: ["normal"],
